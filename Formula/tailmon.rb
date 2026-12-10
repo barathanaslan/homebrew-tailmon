@@ -5,21 +5,21 @@
 class Tailmon < Formula
   desc "Tailnet-wide resource monitor (agent, TUI, JSON for AI tools)"
   homepage "https://github.com/barathanaslan/tailmon"
-  version "0.4.3"
+  version "0.4.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.3/tailmon_0.4.3_darwin_amd64.tar.gz"
-      sha256 "5e69b064c42b01f802db559ba1cf43d63ddb07e791a9e42d3e05ad2b1d62b3cc"
+      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.6/tailmon_0.4.6_darwin_amd64.tar.gz"
+      sha256 "3fd30b85fd7e49772f4e05fa7e9f1393ee7d0bd39d512207785faf7f81fb8973"
 
       define_method(:install) do
         bin.install "tailmon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.3/tailmon_0.4.3_darwin_arm64.tar.gz"
-      sha256 "f58cd6c94ee20b789b11b8ff69d83ebd287e617c9e95cd7c34dbd736bc04a1a8"
+      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.6/tailmon_0.4.6_darwin_arm64.tar.gz"
+      sha256 "1934dea71ed42f05e796f64a10da7706c341d5ca6eff73b8ed4bad4f768f2d26"
 
       define_method(:install) do
         bin.install "tailmon"
@@ -29,15 +29,15 @@ class Tailmon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.3/tailmon_0.4.3_linux_amd64.tar.gz"
-      sha256 "f7c3ab481db3a6f1f27539d38a99dc3094c69867b3f37ff7502c416a853a616e"
+      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.6/tailmon_0.4.6_linux_amd64.tar.gz"
+      sha256 "beb2364ad3a985e30133b6959c377722563f9d876041057a5f61965d7d7145ed"
       define_method(:install) do
         bin.install "tailmon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.3/tailmon_0.4.3_linux_arm64.tar.gz"
-      sha256 "843c6d8649c936b502632746f19d24fac759d0bb82c111371a9209bda1c858da"
+      url "https://github.com/barathanaslan/tailmon/releases/download/v0.4.6/tailmon_0.4.6_linux_arm64.tar.gz"
+      sha256 "4331719a2dc1684e4d54ef9377f915729c192f392668ee101f3cb59b1957d855"
       define_method(:install) do
         bin.install "tailmon"
       end
